@@ -1,0 +1,5 @@
+Skipping image OS validation for hb__4ecb29ad2c6c80f7e6e4fd3db3e44828: docker inspect returned 1
+Collecting main service artifacts
+Trial log-report__g8GsfQo failed: No reward file found at jobs/2026-07-01__23-16-11/log-report__g8GsfQo/verifier/reward.txt or jobs/2026-07-01__23-16-11/log-report__g8GsfQo/verifier/reward.json
+Exception RewardFileNotFoundError is in exclude_exceptions, not retrying
+Not retrying trial because the exception is not in include_exceptions or the maximum number of retries has been reached
